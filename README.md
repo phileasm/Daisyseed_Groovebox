@@ -11,7 +11,7 @@ It uses Arduino Mega and 3 multiplexers to get buttons and MIDI inputs. Then dat
 
 I'll try to upload a wiring diagram in a few weeks but if you really can't wait, you should be able to reverse engineer the code to deduce how everything's connected. Have fun !)
 
-Work in progress :
+# Work in progress :
 - Only one Daisy Seed is connected and handles the whole process, which is not ideal (glitches when clips playing > 3 or 4 ...) => need to parallel processing with the second Daisy Seed
 - Speakers and headphone output is the same signal. It would be nice to be able to hear different things, like sound previews on headphones only, etc
 - Add stereo to some effects (delay, verb, chorus ?, ...)
